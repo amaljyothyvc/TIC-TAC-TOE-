@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modular Tic-Tac-Toe</title>
+    <!-- Link to external CSS styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Tic-Tac-Toe</h1>
+    <div class="status" id="statusMessage">Player <span class="x-player">X</span>'s turn</div>
+
+    <!-- The 3x3 Grid Board -->
+    <table id="board">
+        <tr>
+            <td data-index="0"></td>
+            <td data-index="1"></td>
+            <td data-index="2"></td>
+        </tr>
+        <tr>
+            <td data-index="3"></td>
+            <td data-index="4"></td>
+            <td data-index="5"></td>
+        </tr>
+        <tr>
+            <td data-index="6"></td>
+            <td data-index="7"></td>
+            <td data-index="8"></td>
+        </tr>
+    </table>
+
+    <button class="btn" id="resetBtn">Restart Game</button>
+
+    <!-- Link to external JavaScript logic -->
+    <script src="script.js"></script>
+</body>
+</html>
