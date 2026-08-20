@@ -1,0 +1,81 @@
+:root {
+    --primary: #3c3e59;
+    --x-color: #p74c3c;
+    --o-color: #3498db;
+    --border: #bdc3c7;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f8f9fa;
+}
+
+h1 {
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.status {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 20px;
+    height: 30px;
+}
+
+table {
+    border-collapse: collapse;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+td {
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 2.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    border: 4px solid var(--border);
+    transition: background 0.2s ease;
+}
+
+td:hover {
+    background-color: #f1f2f6;
+}
+
+/* Remove outer edges of the table */
+tr:first-child td { border-top: none; }
+tr:last-child td { border-bottom: none; }
+td:first-child { border-left: none; }
+td:last-child { border-right: none; }
+
+/* Dynamic text colors for markers */
+.x-player { color: var(--x-color); }
+.o-player { color: var(--o-color); }
+
+.btn {
+    margin-top: 25px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    background-color: var(--primary);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: #34495e;
+}
